@@ -113,7 +113,7 @@
     }
   },
   "scripts": {
-    "dev": "node api.js && gulp",
+    "dev": "node init && gulp",
     "test": "gscan .",
     "test:ci": "gscan --fatal --verbose .",
     "zip": "gulp zip"
